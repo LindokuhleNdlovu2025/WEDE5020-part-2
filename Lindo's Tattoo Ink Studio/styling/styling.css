@@ -1,0 +1,75 @@
+/* General Styles */
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(173, 160, 160);
+
+
+}
+
+a {
+  color: rgb(255, 224, 224);
+  text-decoration: solid;
+  margin: 0 15px;
+  font-weight: bold;
+  background-color: rgb(8, 18, 37);
+  border: rgb(175, 230, 82);
+  padding: 10px 15px;
+  border-radius: 20px;
+
+}
+h1 ,h2{
+  color: rgb(138, 11, 131);
+  text-align: center;
+}
+
+p {
+  color: rgb(255, 255, 255);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  text-decoration: solid;
+
+
+
+}
+
+body {
+  background-color: #64cae4;
+  
+}
+
+a:hover{
+  background-color: grey;
+  border-radius: 1,2cm;
+  animation: infinite;
+  transform: translate(-5px);
+  
+}
+
+@media (max-width: 992px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+}
+
+footer {
+padding: auto;
+margin-top: 20px;
+box-shadow: 0 -1px 3px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-shadow: 1px 1px 2px;
+align-items: center;
+display: flex;
+font-size: smaller;
+}
+
+
